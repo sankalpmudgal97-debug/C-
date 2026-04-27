@@ -1,2 +1,1 @@
-# C-
-My c++ programs
+C++ Programs
